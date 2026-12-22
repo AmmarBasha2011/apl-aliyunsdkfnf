@@ -1,0 +1,20 @@
+{
+  "name": "aliyunsdkfnf",
+  "package": "aliyun-python-sdk-fnf",
+  "version": "1.0.0",
+  "title": "مكتبة aliyunsdkfnf للغة APL",
+  "description": "مكتبة aliyunsdkfnf للغة APL. كلمات عربية للغة APL تلف حزمة aliyunsdkfnf.",
+  "entry": "aliyunsdkfnf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aliyun-python-sdk-fnf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aliyunsdkfnf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aliyunsdkfnf"
+}
