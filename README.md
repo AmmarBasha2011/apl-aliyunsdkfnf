@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة aliyunsdkfnf للغة APL
 
 مكتبة aliyunsdkfnf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aliyunsdkfnf`.
